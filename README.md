@@ -3,7 +3,7 @@
 ## Who am I?
 
 - **Engineering Leadership:** Led Platform Engineering at VMware and Pivotal, managing 13+ engineers. Delivered Eventing Runtimes, driving operational excellence via blameless post-mortems that improved lead time, reduced MTTR, and cut Sev-1 incidents by 40%.
-- **Technical Architecture:** Designed Fever's automation services reducing support tickets by 40% via self-service flows, and architected VMware's observability platform boosting deployment frequency by 50% for 80+ teams.
+- **Technical Architecture:** Architected VMware's observability platform boosting deployment frequency by 50% for 80+ teams.
 - **Cloud-Native Expertise:** Knative maintainer and CKA/CKS certified. Built Pivotal's networking layer achieving 99.999% uptime and spearheaded organizational Kubernetes adoption for 100+ engineers.
 - If you want to work with Dolfo or give him feedback you can find tips on his [User Manual](user-manual/README.md).
 
@@ -11,7 +11,7 @@
 
 - **Engineering Manager**: VMware, Pivotal
 - **Principal Software Engineer**: Pivotal
-- **Senior Software Engineer**: Fever, Purchasing Platform, Enova, Sears
+- **Senior Software Engineer**: Purchasing Platform, Enova, Sears
 - **Software Engineer**: Talpor, Insperity
 
 ## Expertise & Tooling
@@ -23,7 +23,7 @@
 
 ## Key Achievements
 
-- 📈 **High Scale Systems**: Architected high-scale platforms at Fever (850k tx/day) and VMware.
+- 📈 **High Scale Systems**: Architected high-scale platforms at VMware.
 - 💓 **Transformation**: Reduced Sev-1 incidents by 40% and increased deployments by 50% at VMware.
 - 💻 **Open Source**: Maintainer for Knative; delivered major releases and driven RFCs.
 
