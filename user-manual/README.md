@@ -10,7 +10,7 @@ Thank you for taking the time to read my user manual. The purpose of this guide 
 
 **About Me:** 
 I am a Software Engineering Leader with over 15 years of experience building cloud-native platforms and leading high-performing teams. 
-- **Leadership:** Previously Engineering Manager at GoDaddy and VMware, where I managed teams of 13+ engineers and delivered critical services like Authorization and Eventing Runtimes.
+- **Leadership:** Engineering Manager, previously at VMware, where I managed teams of 13+ engineers and delivered critical services like Eventing Runtimes.
 - **Impact:** transform teams by driving operational excellence—cutting Sev-1 incidents by 40%, reducing MTTR, and improving lead time via blameless post-mortems.
 - **Tech:** I am a Knative maintainer and CKA/CKS certified, with deep expertise in Kubernetes, Distributed Systems, and Event-Driven Architectures.
 
