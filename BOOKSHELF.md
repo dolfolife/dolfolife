@@ -33,7 +33,7 @@ Outside the domain of my work, I read about 4 main topics: cooking, psychology, 
 - [12 Rules for Life](https://www.amazon.com/12-Rules-Life-Antidote-Chaos/dp/0345816021)
 - [Beyond Order: 12 More Rules for Life](https://www.amazon.com/Beyond-Order-More-Rules-Life/dp/0593084640)
 - [Seize the Fire: Heroism, Duty, and Nelson's Battle of Trafalgar](https://www.amazon.com/Seize-Fire-Heroism-Nelsons-Trafalgar/dp/0060753625)
-- [The Completion Process](https://completionprocess.com/)
+- [The Completion Process](https://thecompletionprocess.com/)
 
 ### Cooking Books
 
