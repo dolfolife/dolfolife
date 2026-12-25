@@ -12,7 +12,7 @@ Thank you for taking the time to read my user manual. The purpose of this guide 
 I am a Software Engineering Leader with over 15 years of experience building cloud-native platforms and leading high-performing teams. 
 - **Leadership:** Engineering Manager, previously at VMware, where I managed teams of 13+ engineers and delivered critical services like Eventing Runtimes.
 - **Impact:** transform teams by driving operational excellence—cutting Sev-1 incidents by 40%, reducing MTTR, and improving lead time via blameless post-mortems.
-- **Tech:** I am a Knative maintainer and CKA/CKS certified, with deep expertise in Kubernetes, Distributed Systems, and Event-Driven Architectures.
+- **Tech:** I helped maintain Knative, and I have deep expertise in Kubernetes, Distributed Systems, and Event-Driven Architectures.
 
 ## Conditions I like to work in
 
@@ -30,7 +30,7 @@ I am a Software Engineering Leader with over 15 years of experience building clo
 
 - I use Slack to keep in touch with my team, colleagues, and friends. You can find me on Kubernetes, Cloud Foundry, or Knative Slack by mentioning @dolfo.
 - You can reach me via email at me@dolfo.codes.
-- Follow my blog at [dolfo.codes](https://dolfo.codes) for thoughts on software engineering, team leadership, and event-driven architectures.
+- Read [Dolfo Writes](https://dolfo.codes/posts/) for my articles on leading teams and building software, including with AI.
 - Connect with me on [LinkedIn](https://linkedin.com/in/dolfolife) or [GitHub](https://github.com/dolfolife).
 
 ## How I best receive feedback
@@ -58,7 +58,7 @@ I get excited when I get feedback that helps me improve my work. It is a sign of
 ## Things I read
 
 - **Software Engineering:** I am interested in learning about patterns, problem-solving approaches, and ways of thinking that other programmers have used in the past.
-- **AI & Agents:** Currently diving deep into AI Agentic flows, LangChain, and LangGraph to understand how to build intelligent, autonomous systems.
+- **AI & Agents:** I read about building with AI and how people and agents can share work. You can see what I'm building in [Dolfo Codes](https://dolfo.codes/projects/).
 - **Leadership:** I am focused on team cohesion, coaching, mentoring, and leading teams. I read heavily on leadership, management, and organizational behavior to support my role as a motivator and empathetic leader.
 - **Personal:** Outside of work, I enjoy reading about personal development, psychology, science, and cooking.
 

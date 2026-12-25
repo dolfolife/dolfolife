@@ -10,7 +10,7 @@ user-manual/   - "User manual" describing how Dolfo works
 ```
 
 ## Root README
-The main README introduces Dolfo and points to the user manual.
+The main README introduces Dolfo, his projects, featured articles and background. It links to dolfo.codes, the user manual and the bookshelf.
 
 ## User Manual
 `user-manual/README.md` provides details about Dolfo's work style and preferences.

@@ -1,46 +1,33 @@
-# Welcome to Dolfo's GitHub Profile
+# Hi, I'm Dolfo
 
-## Who am I?
+I'm a software engineering manager, and I still build. I want a team to know what it's aiming for and to feel safe saying when something is wrong. When things break, I look for what to fix, not who to blame.
 
-- **Engineering Leadership:** Led Platform Engineering at VMware and Pivotal, managing 13+ engineers. Delivered Eventing Runtimes, driving operational excellence via blameless post-mortems that improved lead time, reduced MTTR, and cut Sev-1 incidents by 40%.
-- **Technical Architecture:** Architected VMware's observability platform boosting deployment frequency by 50% for 80+ teams.
-- **Cloud-Native Expertise:** Knative maintainer and CKA/CKS certified. Built Pivotal's networking layer achieving 99.999% uptime and spearheaded organizational Kubernetes adoption for 100+ engineers.
-- If you want to work with Dolfo or give him feedback you can find tips on his [User Manual](user-manual/README.md).
+## What I'm building
 
-## Career Journey
+- **[WorkChoir](https://dolfo.codes/projects/workchoir/)** (early pre-release, [open source](https://github.com/WorkChoir/workchoir)): keeps a record of what people and agents are trying to finish, who gets to decide and what evidence they have so far.
+- **[Monara](https://dolfo.codes/projects/monara/)** (private beta): helps a group plan a trip together. Everyone sees the same day-by-day plan and can vote on changes.
+- **[AI Hub House](https://dolfo.codes/projects/ai-hub-house/)** (in development): a team of AI experts that helps a household run its home and its life.
 
-- **Engineering Manager**: VMware, Pivotal
-- **Principal Software Engineer**: Pivotal
-- **Senior Software Engineer**: Purchasing Platform, Enova, Sears
-- **Software Engineer**: Talpor, Insperity
+## What I write about
 
-## Expertise & Tooling
+Leading teams and building software, including with AI. A few to start with:
 
-- **Leadership & Strategy**: Engineering Management, Team Building, Product Strategy, Technical Direction, Mentorship, Operational Excellence
-- **Architecture & Cloud**: Domain Driven Design, Kubernetes, Platform Engineering, Event-Driven Arch., Distributed Systems, Authorization/OAuth
-- **Processes & Practices**: Agile Methodologies, CI/CD Pipelines, DORA Metrics, Incident Management, Blameless Post-Mortems
-- **Technology Stack**: Go (Golang), Python, Java/Kotlin, JavaScript/TypeScript
+- [Team Modes: Delivery Mode vs. Rescue Mode](https://dolfo.codes/posts/team-modes/)
+- [Why I built WorkChoir](https://dolfo.codes/posts/introducing-workchoir/)
+- [Coaching and Mentoring](https://dolfo.codes/posts/mentoring-coaching-sponsorship/)
+- [How I use Docker Sandboxes to build my personal agentic platform](https://dolfo.codes/posts/building-my-personal-agentic-platform-with-docker-sandboxes/)
 
-## Key Achievements
+Read the rest at [Dolfo Writes](https://dolfo.codes/posts/).
 
-- 📈 **High Scale Systems**: Architected high-scale platforms at VMware.
-- 💓 **Transformation**: Reduced Sev-1 incidents by 40% and increased deployments by 50% at VMware.
-- 💻 **Open Source**: Maintainer for Knative; delivered major releases and driven RFCs.
+## Before this
 
-## My Life Philosophy
+I led platform engineering teams at VMware and Pivotal, and I was an engineer at Pivotal before I managed there. I also helped maintain Knative, an open source project for running serverless and event-driven applications on Kubernetes.
 
-> "Goals, metrics, and knowledge are the foundation to move forward"
+- Led platform engineering teams of 13+ engineers at VMware and Pivotal.
+- Cut Sev-1 incidents by 40% at VMware through blameless post-mortems.
+- Architected VMware's observability platform, which helped 80+ teams deploy 50% more often.
+- Built Pivotal's networking layer, which reached 99.999% uptime.
 
-## What Dolfo is working on right now
+## Get in touch
 
-- Learning AI Agentic flows using LangChain and LangGraph, exploring how to build intelligent, autonomous systems that can reason and take action.
-- Contributing to open-source projects including Knative Eventing and Functions for Knative as a maintainer.
-- Bringing reactive and event-driven programming patterns into the portfolio of paradigms people use to build their applications.
-
-## Repository Overview
-
-For a tour of this repository's structure and key files, see [CODEBASE_OVERVIEW.md](./CODEBASE_OVERVIEW.md). It explains the purpose of each directory.
-
-## Links
-
-- Blog: https://dolfo.codes
+Email me at [me@dolfo.codes](mailto:me@dolfo.codes), or find me on [LinkedIn](https://www.linkedin.com/in/dolfolife). If we're going to work together, [my user manual](user-manual/README.md) explains how I work best, and [my bookshelf](BOOKSHELF.md) lists what I read. There's more about me at [dolfo.codes](https://dolfo.codes/about/).
